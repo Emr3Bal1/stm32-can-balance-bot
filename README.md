@@ -50,3 +50,68 @@ Projenin ilk aşamasında amaç; mekanik olarak desteklenen, tank benzeri iki te
                        +---- UART/SPI/I2C
                        |
                        +---- [ESP32 Interface - Optional]
+
+
+Main Components
+Component	Purpose	Status
+STM32 MCU	Main controller	Planned
+ESP32 Mini	Wireless interface / telemetry	Optional
+IMU	Angle estimation	Planned
+Motor Driver	Motor control	To be selected
+Motors	Locomotion	To be selected
+Battery	Power source	To be selected
+CAN Transceiver	CANBus physical layer	Planned
+Chassis	Mechanical structure	Planned
+
+## Work Packages
+WP	Title	Status
+WP00	Project Setup	Not Started
+WP01	Mechanical Base Design	Not Started
+WP02	STM32 Bring-up	Not Started
+WP03	Motor Control	Not Started
+WP04	CANBus Communication	Not Started
+WP05	IMU Integration	Not Started
+WP06	Balance Control	Not Started
+WP07	ESP32 Interface	Optional
+
+## Development Roadmap
+Phase 1 - Base Platform
+Repository and documentation setup
+Component selection
+Initial mechanical layout
+STM32 project creation
+GPIO, timer, PWM and debug setup
+Basic motor test
+Phase 2 - Communication and Feedback
+Encoder reading
+CANBus message structure
+Motor driver communication
+Basic telemetry
+PC-side debug/logging
+Phase 3 - Sensor Fusion
+IMU data acquisition
+Sensor calibration
+Complementary filter
+Kalman filter implementation
+Angle estimation test
+Phase 4 - Balance Control
+PID balance controller
+Motor velocity loop
+Safety limits
+Fall detection
+Tuning and test procedure
+Phase 5 - Extended Features
+ESP32 wireless interface
+Web/mobile telemetry page
+Logging
+Draw.io architecture diagrams
+GitHub project board
+Documentation
+
+Detailed documentation can be found under the docs/ directory.
+
+docs/architecture/
+docs/requirements/
+docs/work_packages/
+hardware/
+firmware/
